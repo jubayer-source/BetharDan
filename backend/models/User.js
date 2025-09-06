@@ -16,7 +16,12 @@ const userSchema = new mongoose.Schema({
   },
   role: {
     type: String,
-    enum: ['medical_admin', 'varsity_admin', 'doctor', 'pharmacist'], // You can add 'staff' or 'nurse' if needed
+    enum: ['medical_admin', 'varsity_admin', 'doctor', 'pharmacist'],
+    required: true
+  },
+  session: {
+    type: String,
+    enum: ['2024-25', '2023-24', '2022-23', '2021-22', '2020-21', '2019-20'],
     required: true
   }
 });
